@@ -3,3 +3,5 @@
 # PASSO 1: Importar biblioteca random e criar 4 jogadores.
 # PASSO 2: Fazer com que os 4 jogadores joguem um numero aleatório entre 1 e 6 e armazenar em um dicionario.
 # PASSO 3: colocar o dicionario em ordem do jogador com numero mais alto ao mais baixo.
+
+import random
