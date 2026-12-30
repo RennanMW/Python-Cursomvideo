@@ -10,7 +10,7 @@ print('-' * 40)
 jogos = int(input('Quantos jogos quer que eu sorteie?: ')) # Define a quantidade de jogos a serem sorteados
 
 for contador in range(0, jogos):
-    for cont in range(0, 6):
+    while len(jogo) < 6:
         numero = randint(1, 60) # Randomiza um número de 1 a 60
         if numero not in jogo:
             jogo.append(numero) # Adiciona a lista o número sorteado
